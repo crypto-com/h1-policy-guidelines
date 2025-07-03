@@ -1,7 +1,7 @@
 # H1 Policies and Guidelines for Crypto.com
 
 # Our Products
-As a globally regulated company, Crypto.com is required to follow various laws and regulations in order to provide you access to our services. This means that to gain access to our main product, the **Crypto.com App**, you will need to go through a **Know-Your-Customer (KYC)** signup flow. You can find more information at https://help.crypto.com/en/articles/6185958-how-to-sign-up-for-the-crypto-com-app. We encourage you to **download** our app at https://download.crypto.com!
+As a globally regulated company, Crypto.com is required to follow various laws and regulations in order to provide you access to our services. This means that to gain access to our main product, the **Crypto.com App**, you will need to go through a **Know-Your-Customer (KYC)** signup flow. You can find more information at ["How To Sign-Up For The Crypto.com App?"](https://help.crypto.com/en/articles/6185958-how-to-sign-up-for-the-crypto-com-app). We encourage you to **download** our app at https://download.crypto.com!
 
 Our app has **over 100 million users** and, as of **December 2024**, is the **highest-volume cryptocurrency trading app in the United States**. While we understand that going through a sign-up process to gain access to our crown jewels is not ideal for ethical hackers, we are committed to making your experience with our program as **quick, friendly, and fair** as possible.
 
@@ -14,7 +14,7 @@ We will accept reports on any asset that is within Crypto.com's control. For ass
 
 Our HackerOne program is **open scope**; if the asset you are reporting is not explicitly listed, **`*.crypto.com`** will be considered the default scope for that report.
  
-Applications are reviewed in Crypto.com’s sole discretion. Data will be processed in accordance with the Crypto.com **Privacy Policy** (https://crypto.com/privacy).
+Applications are reviewed in Crypto.com’s sole discretion. Data will be processed in accordance with the Crypto.com [**Privacy Policy**](https://crypto.com/privacy).
 
 # Commitments
 By engaging in any activity under this HackerOne program:  
@@ -42,7 +42,7 @@ By engaging in any activity under this HackerOne program:
 
 # Out-of-scope Vulnerabilities
 
-Before submitting, please also review HackerOne’s [**Core Ineligible Findings** list](https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings). Any issue covered there is automatically out-of-scope for this program.
+Before submitting, please also review HackerOne’s [**Core Ineligible Findings**](https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings) list. Any issue covered there is automatically out-of-scope for this program.
 
 
 ## Smart Contracts
