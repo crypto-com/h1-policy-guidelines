@@ -78,14 +78,13 @@ The following severity definitions are the criteria **Crypto.com’s Bug Bounty 
 
 > Have suggestions? Please e-mail **hackerone@crypto.com**.
 
-## Critical
+## Critical (CVSS ≥ 9.0)
 
 A vulnerability is **Critical** when it:  
 • Impacts a **production or customer-facing asset** (or a non-production asset containing production customer data) in a way that compromises confidentiality, integrity, or availability.  
 • Allows **unauthenticated or minimal-interaction** compromise of sensitive systems or data.  
 • Is exploitable **externally**, with **low complexity** or skill.  
 • Provides **root / administrative control**, or equivalent, over servers or infrastructure.  
-• Has a **CVSS score ≥ 9.0**.
 
 Example findings:  
 • External **Remote Code Execution (RCE)**  
@@ -97,14 +96,13 @@ Example findings:
 
 
 
-## High
+## High (CVSS 7.0 - 8.9)
 
 A vulnerability is **High** when it:  
 • Affects **production, customer-facing, or sensitive non-production** systems.  
-• Allows **unauthorised access or modification** of sensitive data or privileges but requires more context or skill than Critical issues.  
+• Allows **unauthorised access or modification** of sensitive data or privileges, but requires more context or skill than Critical issues.  
 • Can be exploited with **moderate technical knowledge**.  
-• Has a **CVSS 7.0 – 8.9**.
-
+]
 Example findings:  
 • **Sensitive Personal information** discloser (limited scope)
 • **Privilege escalation (limited scope)**  
@@ -118,14 +116,13 @@ Example findings:
 
 
 
-## Medium
+## Medium (CVSS 4.0 – 6.9)
 
 A vulnerability is **Medium** when it:  
 • Needs significant user interaction or chaining to reach higher impact.  
 • Affects **unlikely configurations** or presents a limited attack surface.  
 • Causes measurable but non-critical performance degradation.  
 • Involves **low-sensitivity data**.  
-• Has a **CVSS 4.0 – 6.9**.
 
 Example findings:  
 • Unintended **internal information disclosure** (external)  
@@ -137,14 +134,13 @@ Example findings:
 
 
 
-## Low
+## Low (CVSS < 4.0)
 
 A vulnerability is **Low** when it:  
 • Exposes **no sensitive data or infrastructure**.  
 • Represents a **low-impact misconfiguration** or non-exploitable flaw.  
 • Requires unlikely circumstances or complex prerequisites, with minimal consequences.  
 • Causes only **minor performance degradation**.  
-• Has a **CVSS < 4.0**.
 
 Example findings:  
 • XSS performed by an **authenticated admin** user  
