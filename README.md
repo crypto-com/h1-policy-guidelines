@@ -86,6 +86,7 @@ A vulnerability is **Critical** when it:
 • Has a **CVSS score ≥ 9.0**.
 
 Example findings:
+
 • External **Remote Code Execution (RCE)**  
 • Single or cross-tenant **critical data exposure**  
 • **Arbitrary account takeover**  
@@ -104,6 +105,7 @@ A vulnerability is **High** when it:
 • Has a **CVSS 7.0 – 8.9**.
 
 Example findings:
+
 • **Sensitive Personal information** discloser (limited scope)
 • **Privilege escalation (limited scope)**  
 • **Stored / persistent XSS** (external)  
@@ -126,6 +128,7 @@ A vulnerability is **Medium** when it:
 • Has a **CVSS 4.0 – 6.9**.
 
 Example findings: 
+
 • Unintended **internal information disclosure** (external)  
 • Internal **XSS** or **CSRF**  
 • Internal use of **weak cryptography** exploitable by sophisticated actors with valid Proof
@@ -145,6 +148,7 @@ A vulnerability is **Low** when it:
 • Has a **CVSS < 4.0**.
 
 Example findings:
+
 • XSS performed by an **authenticated admin** user  
 • Exposure of default server pages or benign configuration info  
 • **CSRF on non-sensitive functions** (e.g., logout)  
