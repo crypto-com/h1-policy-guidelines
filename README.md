@@ -68,8 +68,7 @@ We only consider the **latest mainnet releases** of blockchain assets as in-scop
 Crypto.com is serious about security and we do our own internal scanning and testing through a QA process. We know we can't catch everything all the time which is why we rely on the safety net of the hacking community to bolster our processes. We value the participation of every hacker and will be as transparent with our known issues as possible. 
 
 
-# Vulnerability Severity Definitions – Crypto.com
-
+# Vulnerability Severity Definitions
 The following severity definitions are the criteria **Crypto.com’s Bug Bounty team** uses to triage reports and determine bounty amounts. They are a living document and may change over time. Our goals are to  
 • Speed up triage and response times  
 • Remove ambiguity in severity assignment  
