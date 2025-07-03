@@ -38,9 +38,11 @@ By engaging in any activity under this HackerOne program:
 * If we receive **duplicate reports** of a specific vulnerability, only the **first report** is eligible for a reward.  
 * By submitting a bug, **you agree to be bound by these rules**.
 
+
+
 # Out-of-scope Vulnerabilities
 
-Before submitting, please also review HackerOne’s **Core Ineligible Findings** list (https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings). Any issue covered there is automatically out-of-scope for this program.
+Before submitting, please also review HackerOne’s [**Core Ineligible Findings** list](https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings). Any issue covered there is automatically out-of-scope for this program.
 
 
 ## Smart Contracts
@@ -85,8 +87,7 @@ A vulnerability is **Critical** when it:
 • Provides **root / administrative control**, or equivalent, over servers or infrastructure.  
 • Has a **CVSS score ≥ 9.0**.
 
-Example findings:
-
+Example findings:  
 • External **Remote Code Execution (RCE)**  
 • Single or cross-tenant **critical data exposure**  
 • **Arbitrary account takeover**  
@@ -104,8 +105,7 @@ A vulnerability is **High** when it:
 • Can be exploited with **moderate technical knowledge**.  
 • Has a **CVSS 7.0 – 8.9**.
 
-Example findings:
-
+Example findings:  
 • **Sensitive Personal information** discloser (limited scope)
 • **Privilege escalation (limited scope)**  
 • **Stored / persistent XSS** (external)  
@@ -127,8 +127,7 @@ A vulnerability is **Medium** when it:
 • Involves **low-sensitivity data**.  
 • Has a **CVSS 4.0 – 6.9**.
 
-Example findings: 
-
+Example findings:  
 • Unintended **internal information disclosure** (external)  
 • Internal **XSS** or **CSRF**  
 • Internal use of **weak cryptography** exploitable by sophisticated actors with valid Proof
@@ -147,8 +146,7 @@ A vulnerability is **Low** when it:
 • Causes only **minor performance degradation**.  
 • Has a **CVSS < 4.0**.
 
-Example findings:
-
+Example findings:  
 • XSS performed by an **authenticated admin** user  
 • Exposure of default server pages or benign configuration info  
 • **CSRF on non-sensitive functions** (e.g., logout)  
