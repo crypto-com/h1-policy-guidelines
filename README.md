@@ -77,8 +77,6 @@ The following severity definitions are the criteria **Crypto.com’s Bug Bounty 
 
 Have suggestions? Please e-mail **hackerone@crypto.com**.
 
----
-
 ## Critical
 
 A vulnerability is **Critical** when it:  
@@ -96,7 +94,7 @@ Example findings:
 • Exploitation of a **public, actively-exploited CVE** (public ≥ 60 days)  
 • External logic flaw causing **major service total disruption**
 
----
+
 
 ## High
 
@@ -117,7 +115,7 @@ Example findings:
 • **XXE** injection  
 • Use of **weak cryptography** that is practically exploitable
 
----
+
 
 ## Medium
 
@@ -136,7 +134,7 @@ Example findings:
 • Single-actor **logic-based DoS** with measurable slowdown  
 • Path traversal on internal resources  
 
----
+
 
 ## Low
 
@@ -157,7 +155,7 @@ Example findings:
 • Minor info disclosure via non-standard HTTP headers
 • Sites incorrectly mark attacker-supplied URL as “official”
 
--------------------
+-
 
 # Disclaimer
 * **Crypto.com reserves the ultimate decision** and will determine, at its discretion, whether a vulnerability is eligible for a reward and the amount of the award depending on **severity**.  
