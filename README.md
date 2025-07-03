@@ -76,7 +76,7 @@ The following severity definitions are the criteria **Crypto.com’s Bug Bounty 
 • Remove ambiguity in severity assignment  
 • Promote fair bounty payments and researcher satisfaction  
 
-Have suggestions? Please e-mail **hackerone@crypto.com**.
+> Have suggestions? Please e-mail **hackerone@crypto.com**.
 
 ## Critical
 
