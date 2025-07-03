@@ -155,7 +155,6 @@ Example findings:
 • Minor info disclosure via non-standard HTTP headers
 • Sites incorrectly mark attacker-supplied URL as “official”
 
--
 
 # Disclaimer
 * **Crypto.com reserves the ultimate decision** and will determine, at its discretion, whether a vulnerability is eligible for a reward and the amount of the award depending on **severity**.  
