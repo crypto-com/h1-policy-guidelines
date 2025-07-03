@@ -8,13 +8,6 @@ Our app has **over 100 million users** and, as of **December 2024**, is the **hi
 Please email us at **hackerone@crypto.com** if you have any questions, comments, or need help related to our Bug Bounty program.
 
 Thanks for reading and for considering hacking us!
- 
-# Scope Message
-We will accept reports on any asset that is within Crypto.com's control. For assets outside of our control, like vendors (e.g. https://help.crypto.com), we will accept reports if the vulnerability was caused due to a misconfiguration by us.  
-
-Our HackerOne program is **open scope**; if the asset you are reporting is not explicitly listed, **`*.crypto.com`** will be considered the default scope for that report.
- 
-Applications are reviewed in Crypto.com’s sole discretion. Data will be processed in accordance with the Crypto.com [**Privacy Policy**](https://crypto.com/privacy).
 
 # Commitments
 By engaging in any activity under this HackerOne program:  
@@ -38,6 +31,13 @@ By engaging in any activity under this HackerOne program:
 * If we receive **duplicate reports** of a specific vulnerability, only the **first report** is eligible for a reward.  
 * By submitting a bug, **you agree to be bound by these rules**.
 
+
+### Scope Message
+We will accept reports on any asset that is within Crypto.com's control. For assets outside of our control, like vendors (e.g. https://help.crypto.com), we will accept reports if the vulnerability was caused due to a misconfiguration by us.  
+
+Our HackerOne program is **open scope**; if the asset you are reporting is not explicitly listed, **`*.crypto.com`** will be considered the default scope for that report.
+ 
+Applications are reviewed in Crypto.com’s sole discretion. Data will be processed in accordance with the Crypto.com [**Privacy Policy**](https://crypto.com/privacy).
 
 
 # Out-of-scope Vulnerabilities
@@ -66,91 +66,91 @@ We only consider the **latest mainnet releases** of blockchain assets as in-scop
 * **Zero-day vulnerabilities** disclosed within the **last 60 days**
 * **Cash-back vulnerability**
 
-## Internally Known Issues
+### Internally Known Issues
 Crypto.com is serious about security and we do our own internal scanning and testing through a QA process. We know we can't catch everything all the time which is why we rely on the safety net of the hacking community to bolster our processes. We value the participation of every hacker and will be as transparent with our known issues as possible. 
 
 
 # Vulnerability Severity Definitions
 The following severity definitions are the criteria **Crypto.com’s Bug Bounty team** uses to triage reports and determine bounty amounts. They are a living document and may change over time. Our goals are to  
-• Speed up triage and response times  
-• Remove ambiguity in severity assignment  
-• Promote fair bounty payments and researcher satisfaction  
+- Speed up triage and response times  
+- Remove ambiguity in severity assignment  
+- Promote fair bounty payments and researcher satisfaction  
 
 > Have suggestions? Please e-mail **hackerone@crypto.com**.
 
-## Critical (CVSS ≥ 9.0)
+### Critical (CVSS ≥ 9.0)
 
 A vulnerability is **Critical** when it:  
-• Impacts a **production or customer-facing asset** (or a non-production asset containing production customer data) in a way that compromises confidentiality, integrity, or availability.  
-• Allows **unauthenticated or minimal-interaction** compromise of sensitive systems or data.  
-• Is exploitable **externally**, with **low complexity** or skill.  
-• Provides **root / administrative control**, or equivalent, over servers or infrastructure.  
+- Impacts a **production or customer-facing asset** (or a non-production asset containing production customer data) in a way that compromises confidentiality, integrity, or availability.  
+- Allows **unauthenticated or minimal-interaction** compromise of sensitive systems or data.  
+- Is exploitable **externally**, with **low complexity** or skill.  
+- Provides **root / administrative control**, or equivalent, over servers or infrastructure.  
 
 Example findings:  
-• External **Remote Code Execution (RCE)**  
-• Single or cross-tenant **critical data exposure**  
-• **Arbitrary account takeover**  
-• **Privilege escalation to root/admin**  
-• Exploitation of a **public, actively-exploited CVE** (public ≥ 60 days)  
-• External logic flaw causing **major service total disruption**
+- External **Remote Code Execution (RCE)**  
+- Single or cross-tenant **critical data exposure**  
+- **Arbitrary account takeover**  
+- **Privilege escalation to root/admin**  
+- Exploitation of a **public, actively-exploited CVE** (public ≥ 60 days)  
+- External logic flaw causing **major service total disruption**
 
 
 
-## High (CVSS 7.0 - 8.9)
+### High (CVSS 7.0 - 8.9)
 
 A vulnerability is **High** when it:  
-• Affects **production, customer-facing, or sensitive non-production** systems.  
-• Allows **unauthorised access or modification** of sensitive data or privileges, but requires more context or skill than Critical issues.  
-• Can be exploited with **moderate technical knowledge**.  
-]
+- Affects **production, customer-facing, or sensitive non-production** systems.  
+- Allows **unauthorised access or modification** of sensitive data or privileges, but requires more context or skill than Critical issues.  
+- Can be exploited with **moderate technical knowledge**.  
+
 Example findings:  
-• **Sensitive Personal information** discloser (limited scope)
-• **Privilege escalation (limited scope)**  
-• **Stored / persistent XSS** (external)  
-• **CSRF on sensitive functions** (external)  
-• External exposure of sensitive info via **stack traces**  
-• Internal **RCE, command or SQL injection** without mitigating factors  
-• **SSRF**, external **path traversal**, **unrestricted file upload (high risk)**  
-• **XXE** injection  
-• Use of **weak cryptography** that is practically exploitable
+- **Sensitive Personal information** discloser (limited scope)
+- **Privilege escalation (limited scope)**
+- **Stored / persistent XSS** (external)
+- **CSRF on sensitive functions** (external)  
+- External exposure of sensitive info via **stack traces**  
+- Internal **RCE, command or SQL injection** without mitigating factors  
+- **SSRF**, external **path traversal**, **unrestricted file upload (high risk)**  
+- **XXE** injection  
+- Use of **weak cryptography** that is practically exploitable
 
 
 
-## Medium (CVSS 4.0 – 6.9)
+### Medium (CVSS 4.0 – 6.9)
 
 A vulnerability is **Medium** when it:  
-• Needs significant user interaction or chaining to reach higher impact.  
-• Affects **unlikely configurations** or presents a limited attack surface.  
-• Causes measurable but non-critical performance degradation.  
-• Involves **low-sensitivity data**.  
+- Needs significant user interaction or chaining to reach higher impact.  
+- Affects **unlikely configurations** or presents a limited attack surface.  
+- Causes measurable but non-critical performance degradation.  
+- Involves **low-sensitivity data**.  
 
 Example findings:  
-• Unintended **internal information disclosure** (external)  
-• Internal **XSS** or **CSRF**  
-• Internal use of **weak cryptography** exploitable by sophisticated actors with valid Proof
-• Predictable session IDs  
-• Single-actor **logic-based DoS** with measurable slowdown  
-• Path traversal on internal resources  
+- Unintended **internal information disclosure** (external)  
+- Internal **XSS** or **CSRF**  
+- Internal use of **weak cryptography** exploitable by sophisticated actors with valid Proof
+- Predictable session IDs  
+- Single-actor **logic-based DoS** with measurable slowdown  
+- Path traversal on internal resources  
 
 
 
-## Low (CVSS < 4.0)
+### Low (CVSS < 4.0)
 
 A vulnerability is **Low** when it:  
-• Exposes **no sensitive data or infrastructure**.  
-• Represents a **low-impact misconfiguration** or non-exploitable flaw.  
-• Requires unlikely circumstances or complex prerequisites, with minimal consequences.  
-• Causes only **minor performance degradation**.  
+- Exposes **no sensitive data or infrastructure**.  
+- Represents a **low-impact misconfiguration** or non-exploitable flaw.  
+- Requires unlikely circumstances or complex prerequisites, with minimal consequences.  
+- Causes only **minor performance degradation**.  
 
 Example findings:  
-• XSS performed by an **authenticated admin** user  
-• Exposure of default server pages or benign configuration info  
-• **CSRF on non-sensitive functions** (e.g., logout)  
-• Documentation bugs with outdated but non-critical info  
-• Verbose error messages revealing **non-sensitive** details  
-• Lack of rate limiting on **low-impact** features  
-• Minor info disclosure via non-standard HTTP headers
-• Sites incorrectly mark attacker-supplied URL as “official”
+- XSS performed by an **authenticated admin** user  
+- Exposure of default server pages or benign configuration info  
+- **CSRF on non-sensitive functions** (e.g., logout)  
+- Documentation bugs with outdated but non-critical info  
+- Verbose error messages revealing **non-sensitive** details  
+- Lack of rate limiting on **low-impact** features  
+- Minor info disclosure via non-standard HTTP headers
+- Sites incorrectly mark attacker-supplied URL as “official”
 
 
 # Disclaimer
