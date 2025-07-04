@@ -44,31 +44,7 @@ Applications are reviewed in Crypto.com’s sole discretion. Data will be proces
 
 Before submitting, please also review HackerOne’s [**Core Ineligible Findings**](https://docs.hackerone.com/en/articles/8494488-core-ineligible-findings) list. Any issue covered there is automatically out-of-scope for this program.
 
-
-## Smart Contracts
-For vulnerabilities against **in-scope smart contracts**, please note that we score internally only based on **potential impact to user funds** and **cryptographic security** rather than CVSS 3.1. As always, all reports must come with a valid **Proof-of-Concept (PoC)**. Reports that rely solely on **theoretical attacks** (e.g., governance attacks, incorrect data supplied by third-party oracles, sybil attacks, or lack of liquidity) are **not considered valid**.  
-We only consider the **latest mainnet releases** of blockchain assets as in-scope. We will not consider reports against assets marked "Mock" or "Test". Any report that drains another individual's funds or blocks them from accessing their funds **without their consent** will automatically make you **ineligible** for this program.
-
-## **Ineligible Vulnerabilities**
-* **AI / Deepfake KYC bypass** or similar scenarios  
-* **Email-verification deficiencies**, expired password-reset links, or **password-complexity** issues  
-* **Email enumeration** (e.g., identifying e-mails via password reset)  
-* **Usability issues**  
-* Issues in **third-party apps** that merely consume the Crypto.com OpenAPI  
-* Reports from **automated scanners** without exploitability demonstration  
-* Vulnerabilities related to **autofill web forms**  
-* Use of **known vulnerable libraries** without a PoC  
-* **Cache-control** related issues  
-* Exposure of **internal IPs / domains**  
-* **Broken third-party links** not presented as owned by us  
-* **Non-technical attacks** (physical, social-engineering, phishing, etc.)  
-* **Exposed passwords** that are not the fault of Crypto.com
-* **Zero-day vulnerabilities** disclosed within the **last 60 days**
-* **Cash-back vulnerability**
-
-### Internally Known Issues
-Crypto.com is serious about security and we do our own internal scanning and testing through a QA process. We know we can't catch everything all the time which is why we rely on the safety net of the hacking community to bolster our processes. We value the participation of every hacker and will be as transparent with our known issues as possible. 
-
+For more details, please refer to [Out-of-scope Vulnerabilities](out-of-scope-vulnerabilities.md)
 
 # Vulnerability Severity Definitions
 The following severity definitions are the criteria **Crypto.com’s Bug Bounty team** uses to triage reports and determine bounty amounts. They are a living document and may change over time. Our goals are to  
@@ -78,80 +54,7 @@ The following severity definitions are the criteria **Crypto.com’s Bug Bounty 
 
 > Have suggestions? Please e-mail **hackerone@crypto.com**.
 
-### Critical (CVSS ≥ 9.0)
-
-A vulnerability is **Critical** when it:  
-- Impacts a **production or customer-facing asset** (or a non-production asset containing production customer data) in a way that compromises confidentiality, integrity, or availability.  
-- Allows **unauthenticated or minimal-interaction** compromise of sensitive systems or data.  
-- Is exploitable **externally**, with **low complexity** or skill.  
-- Provides **root / administrative control**, or equivalent, over servers or infrastructure.  
-
-Example findings:  
-- External **Remote Code Execution (RCE)**  
-- Single or cross-tenant **critical data exposure**  
-- **Arbitrary account takeover**  
-- **Privilege escalation to root/admin**  
-- Exploitation of a **public, actively-exploited CVE** (public ≥ 60 days)  
-- External logic flaw causing **major service total disruption**
-
-
-
-### High (CVSS 7.0 - 8.9)
-
-A vulnerability is **High** when it:  
-- Affects **production, customer-facing, or sensitive non-production** systems.  
-- Allows **unauthorised access or modification** of sensitive data or privileges, but requires more context or skill than Critical issues.  
-- Can be exploited with **moderate technical knowledge**.  
-
-Example findings:  
-- **Sensitive Personal information** discloser (limited scope)
-- **Privilege escalation (limited scope)**
-- **Stored / persistent XSS** (external)
-- **CSRF on sensitive functions** (external)  
-- External exposure of sensitive info via **stack traces**  
-- Internal **RCE, command or SQL injection** without mitigating factors  
-- **SSRF**, external **path traversal**, **unrestricted file upload (high risk)**  
-- **XXE** injection  
-- Use of **weak cryptography** that is practically exploitable
-
-
-
-### Medium (CVSS 4.0 – 6.9)
-
-A vulnerability is **Medium** when it:  
-- Needs significant user interaction or chaining to reach higher impact.  
-- Affects **unlikely configurations** or presents a limited attack surface.  
-- Causes measurable but non-critical performance degradation.  
-- Involves **low-sensitivity data**.  
-
-Example findings:  
-- Unintended **internal information disclosure** (external)  
-- Internal **XSS** or **CSRF**  
-- Internal use of **weak cryptography** exploitable by sophisticated actors with valid Proof
-- Predictable session IDs  
-- Single-actor **logic-based DoS** with measurable slowdown  
-- Path traversal on internal resources  
-
-
-
-### Low (CVSS < 4.0)
-
-A vulnerability is **Low** when it:  
-- Exposes **no sensitive data or infrastructure**.  
-- Represents a **low-impact misconfiguration** or non-exploitable flaw.  
-- Requires unlikely circumstances or complex prerequisites, with minimal consequences.  
-- Causes only **minor performance degradation**.  
-
-Example findings:  
-- XSS performed by an **authenticated admin** user  
-- Exposure of default server pages or benign configuration info  
-- **CSRF on non-sensitive functions** (e.g., logout)  
-- Documentation bugs with outdated but non-critical info  
-- Verbose error messages revealing **non-sensitive** details  
-- Lack of rate limiting on **low-impact** features  
-- Minor info disclosure via non-standard HTTP headers
-- Sites incorrectly mark attacker-supplied URL as “official”
-
+For more details, please refer to [Vulnerability Severity Definitions](vulnerability-severity-definitions.md)
 
 # Disclaimer
 * **Crypto.com reserves the ultimate decision** and will determine, at its discretion, whether a vulnerability is eligible for a reward and the amount of the award depending on **severity**.  
