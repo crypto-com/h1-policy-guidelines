@@ -23,8 +23,10 @@ By engaging in any activity under this HackerOne program:
 - You commit to **reporting potential security issues only through our Bug Bounty program**
  
 # Program Rules
-* Make a **good-faith** effort to avoid privacy violations, destruction of data, or interruption/degradation of our businesses, including **Denial-of-Service** attacks.  
-* **Do not exploit** the vulnerability in any way, including through making it public or by obtaining a profit (other than a reward under this Program).  
+* Researchers must **limit the amount** of data accessed or **exfiltrated strictly** to what is required to demonstrate the vulnerability.
+  * Example: For a SQL-injection finding, extracting a **single, non-sensitive row or schema details** is generally sufficient; dumping the entire database is **unnecessary and prohibited**.
+  * Example: To prove exposure of personally identifiable information (PII), **redact or mask any sensitive values** (e.g., replace names, e-mails, or IDs with `REDACTED`) before sharing PoC material.
+* Any exploit or data extraction must **stop immediately once the vulnerability is proven**, including obtaining a profit with the PoC (other than a reward under this Program).  
 * Follow [HackerOne's disclosure guidelines](https://www.hackerone.com/disclosure-guidelines). **Do not publicly disclose** any vulnerabilities without our consent. We will not approve Public Disclosure requests until the vulnerability has been resolved.  
 * **Do not attempt non-technical attacks** such as social engineering, phishing, or physical attacks against our employees, users, or infrastructure.  
 * Submit **only one vulnerability per submission**, unless you need to chain vulnerabilities to demonstrate impact.  
