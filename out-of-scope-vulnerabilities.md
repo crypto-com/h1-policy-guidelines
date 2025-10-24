@@ -45,6 +45,7 @@ The following vulnerability types are **always out of scope** and will not be co
   * Network-level flooding attacks
   * Resource exhaustion requiring distributed systems
   * Long-running processes with minimal impact
+  * Large body size in a single HTTP request
 
 ## Internally Known Issues
 
